@@ -20,7 +20,6 @@ const Header = () => {
 
   return (
     <View style={homeStyles.header}>
-
       <View style={homeStyles.titleContainer}>
         <LinearGradient
           colors={colors.gradients.primary}
